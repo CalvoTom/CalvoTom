@@ -1,78 +1,59 @@
-<div id="header" align="center">
-  <img src="profile_card.png" width="180"/>
-</div>
- 
-<div align="center">
-  <a href="https://www.linkedin.com/in/calvo-tom/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/tomclvv"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://www.kaggle.com/"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-</div>
- 
-<h2 align="center">Hey there, welcome to my GitHub 👋</h2>
- 
----
- 
-### About me
- 
-I'm a data scientist in a work-study program at **Michelin** (Roanne, France) and a master's student in **Data Science & Machine Learning** at **Ynov Campus Lyon** (2026-2027).
- 
-At work I build data products for business users, mostly with Dataiku, plus a few larger machine learning projects. On the side I fine-tune small models, build data APIs and ship apps.
- 
-Former competitive skier, now a lifeguard and trail runner.
- 
----
- 
-### Tech stack
- 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=for-the-badge&logo=dataiku&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
- 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
- 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
- 
----
- 
-### Featured projects
- 
-| Project | What it is | Stack |
-|:--|:--|:--|
-| [**HackathonAsus**](https://github.com/CalvoTom/HackathonAsus) | LoRA fine-tuning of Qwen3.5-0.8B to translate French into Breton, Occitan and Catalan without losing safety or general knowledge. One-day hackathon, solo. | PyTorch, PEFT, vLLM |
-| [**AirQuality**](https://github.com/CalvoTom/AirQuality) | REST API serving real-time air pollution indices, built on a weather and pollution data pipeline and deployed with CI. | FastAPI, Docker, GitHub Actions |
-| [**Histopathologic Cancer Detection**](https://github.com/CalvoTom/Histopathologic-Cancer-Detection-Challenge) | CNN that spots metastatic tissue in lymph node scans (Kaggle). | PyTorch |
-| [**Sentinel**](https://github.com/CalvoTom/Sentinel) | Natural disaster prediction from weather and location data, served through an API. 48-hour challenge. | scikit-learn, FastAPI |
-| [**Prisme**](https://github.com/CalvoTom/Prisme) | ETF analysis app: returns, volatility and allocations by investor risk profile. | Pandas, Streamlit |
-| [**LYWAlert**](https://github.com/CalvoTom/LYWAlert) | Real-time weather and river level monitoring for Lyon. Team project. | FastAPI, PostgreSQL |
-| [**Sovalit**](https://github.com/CalvoTom/Sovalit) | Website of my freelance business, self-hosted. | Next.js, TypeScript |
-| [**Grisbi**](https://grisbi.sovalit.com) | Personal finance app connected to bank accounts. [Windows installers](https://github.com/CalvoTom/GrisbiWindowsRealease) are public. | Desktop app |
- 
-<details>
-<summary>Earlier school projects</summary>
- 
-- [Spaceship Titanic Challenge](https://github.com/CalvoTom/Spaceship-Titanic-Challenge): Kaggle tabular classification
-- [GroupieTracker](https://github.com/CalvoTom/GroupieTracker): Go web app built on a REST API
-- [MarketPlace](https://github.com/CalvoTom/MarketPlace): marketplace web app in PHP
-- [PokemonLike](https://github.com/CalvoTom/PokemonLike): Pokémon-style game in C#
- 
-</details>
- 
----
- 
-### GitHub stats
- 
-<div align="center">
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=CalvoTom&theme=tokyonight" alt="GitHub Streak"/>
-</div>
- 
+<img src="assets/header.svg" width="100%" alt="Calvo" />
+
+I'm Tom, a data scientist on a work-study contract at **Michelin** and a master's student in Data Science and Machine Learning at **Ynov Campus Lyon**. I like taking a model all the way to something people use, so I also build products.
+
+<a href="https://www.linkedin.com/in/calvo-tom/"><img src="assets/link-linkedin.svg" height="40" alt="LinkedIn" /></a>
+<a href="https://x.com/tomclvv"><img src="assets/link-x.svg" height="40" alt="X" /></a>
+<a href="https://www.kaggle.com/tomcalvo"><img src="assets/link-kaggle.svg" height="40" alt="Kaggle" /></a>
+
+## Omma
+
+[Omma](https://omma.vision) puts a camera box on production lines and warns the operator when a product isn't right. It compares each label with the approved one: product, allergens, lot, date and mandatory wording. Everything runs inside the box, even with no internet.
+
+<a href="https://omma.vision"><img src="assets/omma.webp" width="100%" alt="Omma: automate the visual inspection of your products. 3D renders of the hardware: a control cabinet with a mast, two camera heads and a signal light" /></a>
+
+`Vision language models` `Fine-tuning` `Edge inference`
+
+## Apps I've shipped
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://grisby.app"><img src="assets/grisby.webp" width="100%" alt="Grisby's cash flow screen with demo data" /></a>
+      <h3><a href="https://grisby.app">Grisby</a></h3>
+      <p>A budgeting app for Mac and Windows, with an iPhone beta. It reads your bank accounts, finds your subscriptions and keeps your data on your computer. Its AI agent works from figures the app has calculated.</p>
+      <p><code>SwiftUI</code> <code>Open banking</code> <code>LLM agent</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6778906494"><img src="assets/bean.webp" width="100%" alt="Three Bean screens: daily budget, caffeine curve and last coffee time" /></a>
+      <h3><a href="https://apps.apple.com/app/id6778906494">Bean</a></h3>
+      <p>An iPhone app for cutting down on caffeine at your own pace. It estimates how much is still active in your body and when to have your last coffee. On the App Store in five languages.</p>
+      <p><code>Flutter</code> <code>Supabase</code></p>
+    </td>
+  </tr>
+</table>
+
+I also take on freelance projects, such as the Labocare website.
+
+## Open source
+
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <a href="https://github.com/CalvoTom/HackathonAsus"><img src="assets/lora.svg" width="100%" alt="chrF++ on the hidden test set, base model then fine-tuned: Breton 6.6 to 16.2, Occitan 32.0 to 51.2, Catalan 40.6 to 46.3" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/CalvoTom/HackathonAsus">Teaching a small LLM regional languages</a></h3>
+      <p>A one-day hackathon by Ynov and Asus, done solo. I fine-tuned Qwen3.5-0.8B to translate French into Breton, Occitan and Catalan.</p>
+      <p>Trained on translation alone, the model stopped refusing dangerous requests. The final version refuses them again and keeps its general knowledge.</p>
+      <p><code>PyTorch</code> <code>LoRA</code> <code>vLLM</code></p>
+    </td>
+  </tr>
+</table>
+
+- [AirQuality](https://github.com/CalvoTom/AirQuality): an API for air pollution indices in France, corrected for weather. `FastAPI` `Docker`
+- [Prisme](https://github.com/CalvoTom/Prisme): ETF returns, volatility and allocation by risk profile. `Pandas` `Streamlit`
+
+## Away from the keyboard
+
+I'm a former competitive skier. Today I'm a lifeguard, and I also do trail running.
